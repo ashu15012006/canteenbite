@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "844923605653",
+    "project_id": "canteen-26c0c",
+    "storage_bucket": "canteen-26c0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:844923605653:android:ea1d8fa1dcac772e55819c",
+        "android_client_info": {
+          "package_name": "com.ashu.canteen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqPV0blfg9sc4pN_hTTRxYMXxEcnZLayM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
